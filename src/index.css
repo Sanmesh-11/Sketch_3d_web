@@ -1,0 +1,23 @@
+/* Reset default browser spacing */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Center app nicely */
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Optional: background color */
+body {
+  background-color: #f5f5f5;
+}
+button {
+  margin-right: 10px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
